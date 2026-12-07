@@ -1,0 +1,27 @@
+{
+  "mint": "ACoY7sMsudK16wfQaiJUidvwE8x5nWTXZGZGHUpdS4hM",
+  "network": "solana",
+  "source": {
+    "mode": "live",
+    "provider": "CoinGecko MCP",
+    "endpoint": "https://mcp.api.coingecko.com/mcp",
+    "fetchedAt": "2026-12-07T03:43:18.752Z"
+  },
+  "rowsReceived": 1,
+  "distinctPools": 1,
+  "dexesObserved": 1,
+  "positivePriceObservations": 1,
+  "priceRange": null,
+  "pricesDisagree": null,
+  "pools": [
+    {
+      "address": "3Hs75kjRUiULNiVnMp1VhSQA9ff48uye6sTMgnRVhLEM",
+      "name": "MONERO / SOL",
+      "dex": "raydium-clmm",
+      "priceUsd": 276.3587118687,
+      "reserveUsd": 1888263450.2575,
+      "volume24hUsd": 3681929.08998835,
+      "evidenceUrl": "https://www.geckoterminal.com/solana/pools/3Hs75kjRUiULNiVnMp1VhSQA9ff48uye6sTMgnRVhLEM"
+    }
+  ]
+}

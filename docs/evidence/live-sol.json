@@ -1,0 +1,201 @@
+{
+  "mint": "So11111111111111111111111111111111111111112",
+  "network": "solana",
+  "source": {
+    "mode": "live",
+    "provider": "CoinGecko MCP",
+    "endpoint": "https://mcp.api.coingecko.com/mcp",
+    "fetchedAt": "2026-12-07T03:43:16.085Z"
+  },
+  "rowsReceived": 20,
+  "distinctPools": 20,
+  "dexesObserved": 5,
+  "positivePriceObservations": 20,
+  "priceRange": {
+    "minUsd": 58.65519956054098,
+    "maxUsd": 62.029290011955865
+  },
+  "pricesDisagree": true,
+  "pools": [
+    {
+      "address": "9yHGU79kpoPjjtWhrbdtNNyyDj2nzBQYsVezh4q4G1Si",
+      "name": "MONERO / SOL",
+      "dex": "raydium-clmm",
+      "priceUsd": 61.48459351658583,
+      "reserveUsd": 1947184447.1452,
+      "volume24hUsd": 2846943.54354475,
+      "evidenceUrl": "https://www.geckoterminal.com/solana/pools/9yHGU79kpoPjjtWhrbdtNNyyDj2nzBQYsVezh4q4G1Si"
+    },
+    {
+      "address": "HWwd82pM8UbLybbBMfCnBKJNikThREAF8nHTh9Jp9g8c",
+      "name": "MONERO / SOL",
+      "dex": "raydium-clmm",
+      "priceUsd": 61.58172507650052,
+      "reserveUsd": 1945296416.1214,
+      "volume24hUsd": 2077658.77936306,
+      "evidenceUrl": "https://www.geckoterminal.com/solana/pools/HWwd82pM8UbLybbBMfCnBKJNikThREAF8nHTh9Jp9g8c"
+    },
+    {
+      "address": "3Hs75kjRUiULNiVnMp1VhSQA9ff48uye6sTMgnRVhLEM",
+      "name": "MONERO / SOL",
+      "dex": "raydium-clmm",
+      "priceUsd": 61.21348365601322,
+      "reserveUsd": 1888263450.2575,
+      "volume24hUsd": 3681929.08998835,
+      "evidenceUrl": "https://www.geckoterminal.com/solana/pools/3Hs75kjRUiULNiVnMp1VhSQA9ff48uye6sTMgnRVhLEM"
+    },
+    {
+      "address": "Hoa2tCQvUKQQHyPEtopNZw8ME62fBDkekXwwbWvYQTC",
+      "name": "MONERO / SOL",
+      "dex": "raydium-clmm",
+      "priceUsd": 61.532565865069415,
+      "reserveUsd": 1788520499.6334,
+      "volume24hUsd": 2502921.42192134,
+      "evidenceUrl": "https://www.geckoterminal.com/solana/pools/Hoa2tCQvUKQQHyPEtopNZw8ME62fBDkekXwwbWvYQTC"
+    },
+    {
+      "address": "E9rK6DD3houNhRzZVxLXPURnxGtpVfu9Pmhib9ikKmHK",
+      "name": "Blip / SOL",
+      "dex": "raydium-clmm",
+      "priceUsd": 60.3770349494949,
+      "reserveUsd": 1288889491.8852,
+      "volume24hUsd": 3257738.52649063,
+      "evidenceUrl": "https://www.geckoterminal.com/solana/pools/E9rK6DD3houNhRzZVxLXPURnxGtpVfu9Pmhib9ikKmHK"
+    },
+    {
+      "address": "4MS7UMt4uemV636PQgK1RLUfLrrPGY4zaXvNKD2zB5Yq",
+      "name": "MONERO / SOL",
+      "dex": "raydium-clmm",
+      "priceUsd": 58.65519956054098,
+      "reserveUsd": 1166480729.4419,
+      "volume24hUsd": 1054790.20236164,
+      "evidenceUrl": "https://www.geckoterminal.com/solana/pools/4MS7UMt4uemV636PQgK1RLUfLrrPGY4zaXvNKD2zB5Yq"
+    },
+    {
+      "address": "AEEgRhhrLySNQ8mnhjuM14MWH43nKcATSyEZc4QYRnNL",
+      "name": "MONERO / SOL",
+      "dex": "raydium-clmm",
+      "priceUsd": 61.692025760338204,
+      "reserveUsd": 1163486524.532,
+      "volume24hUsd": 4039198.5582496,
+      "evidenceUrl": "https://www.geckoterminal.com/solana/pools/AEEgRhhrLySNQ8mnhjuM14MWH43nKcATSyEZc4QYRnNL"
+    },
+    {
+      "address": "HDBf66r3gr4hJ5pfamH7iTyxwUuPbUfXidFBw4j1sXKK",
+      "name": "MONERO / SOL",
+      "dex": "raydium-clmm",
+      "priceUsd": 60.897628584421625,
+      "reserveUsd": 968669208.6441,
+      "volume24hUsd": 4113182.91851344,
+      "evidenceUrl": "https://www.geckoterminal.com/solana/pools/HDBf66r3gr4hJ5pfamH7iTyxwUuPbUfXidFBw4j1sXKK"
+    },
+    {
+      "address": "3KXuv91j2EcrgvG4QZAEHeWMGMcJZMLG5tvuqucyS1mh",
+      "name": "INFINITE / SOL",
+      "dex": "raydium-clmm",
+      "priceUsd": 62.029290011955865,
+      "reserveUsd": 148877824.5169,
+      "volume24hUsd": 310218.510769207,
+      "evidenceUrl": "https://www.geckoterminal.com/solana/pools/3KXuv91j2EcrgvG4QZAEHeWMGMcJZMLG5tvuqucyS1mh"
+    },
+    {
+      "address": "DXMg8yu8tWjmRLzCsSJZLnLyunLXwH1tVWAGz6Vki4Yv",
+      "name": "Blepp / SOL",
+      "dex": "raydium-clmm",
+      "priceUsd": 61.5539755345207,
+      "reserveUsd": 128726688.9123,
+      "volume24hUsd": 269197.948834539,
+      "evidenceUrl": "https://www.geckoterminal.com/solana/pools/DXMg8yu8tWjmRLzCsSJZLnLyunLXwH1tVWAGz6Vki4Yv"
+    },
+    {
+      "address": "2MbzBGdxb1cZJcGQVXc6cUUfXLc4xeoT9C44JEJoubSR",
+      "name": "USOV / SOL",
+      "dex": "raydium-clmm",
+      "priceUsd": 61.498730048474044,
+      "reserveUsd": 128297568.1927,
+      "volume24hUsd": 728990.392995844,
+      "evidenceUrl": "https://www.geckoterminal.com/solana/pools/2MbzBGdxb1cZJcGQVXc6cUUfXLc4xeoT9C44JEJoubSR"
+    },
+    {
+      "address": "6wD3ebAfdQ7KDxxBFxQYhseA9bodzxLL4C3hMbftbHj7",
+      "name": "QRL / SOL",
+      "dex": "raydium-clmm",
+      "priceUsd": 61.85876586925427,
+      "reserveUsd": 14921652.6364,
+      "volume24hUsd": 1239845.28268634,
+      "evidenceUrl": "https://www.geckoterminal.com/solana/pools/6wD3ebAfdQ7KDxxBFxQYhseA9bodzxLL4C3hMbftbHj7"
+    },
+    {
+      "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+      "name": "SOL / USDC",
+      "dex": "orca",
+      "priceUsd": 61.27966199,
+      "reserveUsd": 14448948.3192,
+      "volume24hUsd": 62639751.8899579,
+      "evidenceUrl": "https://www.geckoterminal.com/solana/pools/Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE"
+    },
+    {
+      "address": "CkLrK6jSHpDg8WCbwDcRhrtNHxHjU9oomtzpWhx3Z2tL",
+      "name": "クマ / SOL",
+      "dex": "raydium-clmm",
+      "priceUsd": 59.969404138415484,
+      "reserveUsd": 12496968.5893,
+      "volume24hUsd": 2034416.29214897,
+      "evidenceUrl": "https://www.geckoterminal.com/solana/pools/CkLrK6jSHpDg8WCbwDcRhrtNHxHjU9oomtzpWhx3Z2tL"
+    },
+    {
+      "address": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+      "name": "SOL / USDC",
+      "dex": "raydium",
+      "priceUsd": 61.2780459936,
+      "reserveUsd": 9665830.5011,
+      "volume24hUsd": 2295388.95861884,
+      "evidenceUrl": "https://www.geckoterminal.com/solana/pools/58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2"
+    },
+    {
+      "address": "AUehrmuCrTBtNg7iqjjtb4FWSFeQdJeM3GjK7BVnp6WK",
+      "name": "FIGHT / SOL",
+      "dex": "pumpswap",
+      "priceUsd": 61.66553345357495,
+      "reserveUsd": 7008752.0089,
+      "volume24hUsd": 15006322.8655302,
+      "evidenceUrl": "https://www.geckoterminal.com/solana/pools/AUehrmuCrTBtNg7iqjjtb4FWSFeQdJeM3GjK7BVnp6WK"
+    },
+    {
+      "address": "3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv",
+      "name": "SOL / USDC",
+      "dex": "raydium-clmm",
+      "priceUsd": 61.2796595085,
+      "reserveUsd": 4940171.5609,
+      "volume24hUsd": 19219846.5554315,
+      "evidenceUrl": "https://www.geckoterminal.com/solana/pools/3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv"
+    },
+    {
+      "address": "5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6",
+      "name": "SOL / USDC",
+      "dex": "meteora",
+      "priceUsd": 61.5170727859,
+      "reserveUsd": 3551058.6658,
+      "volume24hUsd": 20919963.2169065,
+      "evidenceUrl": "https://www.geckoterminal.com/solana/pools/5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6"
+    },
+    {
+      "address": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
+      "name": "WETH / SOL",
+      "dex": "orca",
+      "priceUsd": 61.27804599359476,
+      "reserveUsd": 3463247.1896,
+      "volume24hUsd": 20973324.0031147,
+      "evidenceUrl": "https://www.geckoterminal.com/solana/pools/HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF"
+    },
+    {
+      "address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "name": "ZEC / SOL",
+      "dex": "orca",
+      "priceUsd": 61.264715812238315,
+      "reserveUsd": 2670854.109,
+      "volume24hUsd": 14359275.8423439,
+      "evidenceUrl": "https://www.geckoterminal.com/solana/pools/2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C"
+    }
+  ]
+}
