@@ -24,6 +24,8 @@ The CLI queries Solana liquidity pools and compares the requested mint against t
 
 ## Demo
 
+[Watch the 71-second demo on YouTube](https://youtu.be/VGkhDLq3XTw) · [Download the MP4](https://github.com/xiangnuans/solana-pool-evidence/releases/download/v0.1.0/solana-pool-evidence-demo.mp4)
+
 ![Wrapped SOL query and observed pool counts from CoinGecko](docs/wrapped-sol.png)
 
 ![Long-tail token query with one usable pool and a null cross-pool range](docs/single-pool.png)
